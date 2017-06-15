@@ -1,1 +1,1 @@
-Welcome to the AGlobales wiki!
+Welcome to the AGlobales wiki! by Michael Gonzalez
