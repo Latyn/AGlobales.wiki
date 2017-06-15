@@ -1,0 +1,1 @@
+Here we are going to have the documents realated with the structure and development of the application
